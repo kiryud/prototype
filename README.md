@@ -2,6 +2,6 @@
 
 ## ecole 42 seoul campus
 
-(Inner Circle Project)[./Inner\ Circle/Inner\ Circle\ Project.md]
+- [Inner_Circle_Project](./Inner_Circle/Inner_Circle_Project.md)
 
 

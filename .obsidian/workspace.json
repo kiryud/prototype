@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "cab1a028386e935f",
+        "id": "c9dc7ed50dbbdfa8",
         "type": "tabs",
         "children": [
           {
-            "id": "6749999f7da963fb",
+            "id": "eb99aaeb7f5119c5",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "ecole42/project_tamplate.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "새 탭"
+              "title": "project_tamplate"
             }
           }
         ]
@@ -49,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tag:#Lang/C",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -176,6 +180,26 @@
       "bases:새 베이스 생성하기": false
     }
   },
-  "active": "6749999f7da963fb",
-  "lastOpenFiles": []
+  "active": "eb99aaeb7f5119c5",
+  "lastOpenFiles": [
+    "ecole42/Inner_Circle/0_Circle/libft.md",
+    "ecole42/project_tamplate.md",
+    "ecole42/Inner_Circle/6_Circle/ft_transcendence.md",
+    "ecole42/Inner_Circle/5_Circle/Inception.md",
+    "ecole42/Inner_Circle/5_Circle/ft_irc.md",
+    "ecole42/Inner_Circle/5_Circle/cpp-module-05~09.md",
+    "ecole42/Inner_Circle/4_Circle/NetPractice.md",
+    "ecole42/Inner_Circle/4_Circle/miniRT.md",
+    "ecole42/Inner_Circle/4_Circle/cpp-module-00~04.md",
+    "ecole42/Inner_Circle/3_Circle/philosophers.md",
+    "ecole42/Inner_Circle/3_Circle/minishell.md",
+    "ecole42/Inner_Circle/2_Circle/so_long.md",
+    "ecole42/Inner_Circle/2_Circle/push_swap.md",
+    "ecole42/Inner_Circle/2_Circle/pipex.md",
+    "ecole42/Inner_Circle/1_Circle/get_next_line.md",
+    "ecole42/Inner_Circle/1_Circle/ft_printf.md",
+    "ecole42/Inner_Circle/1_Circle/Born2beRoot.md",
+    "ecole42/Inner_Circle/Inner_Circle_Project.md",
+    "README.md"
+  ]
 }
